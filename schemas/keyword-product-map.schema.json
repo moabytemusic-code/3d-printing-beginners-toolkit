@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/moabytemusic-code/3d-printing-beginners-toolkit/main/schemas/keyword-product-map.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "affiliateLinksEnabled",
+    "newsletterSignupEnabled",
+    "mappings"
+  ],
+  "properties": {
+    "affiliateLinksEnabled": {
+      "const": false
+    },
+    "newsletterSignupEnabled": {
+      "const": false
+    },
+    "mappings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "topic",
+          "keywordThemes",
+          "keywordValidation",
+          "searchVolume",
+          "guideUrl",
+          "products"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "topic": {
+            "type": "string",
+            "minLength": 1
+          },
+          "keywordThemes": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "keywordValidation": {
+            "const": "unvalidated"
+          },
+          "searchVolume": {
+            "type": "null"
+          },
+          "guideUrl": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "products": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "category",
+                "candidateProduct",
+                "sku",
+                "manufacturerSourceUrl",
+                "researchStatus",
+                "affiliateProgram",
+                "affiliateUrl",
+                "affiliateEnabled"
+              ],
+              "properties": {
+                "category": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "candidateProduct": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "sku": {
+                  "type": "null"
+                },
+                "manufacturerSourceUrl": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "format": "uri",
+                      "pattern": "^https://"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "researchStatus": {
+                  "const": "needs-verification"
+                },
+                "affiliateProgram": {
+                  "type": "null"
+                },
+                "affiliateUrl": {
+                  "type": "null"
+                },
+                "affiliateEnabled": {
+                  "const": false
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

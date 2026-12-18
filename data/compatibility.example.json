@@ -1,0 +1,10 @@
+{
+  "recordType": "example",
+  "printer": "Illustrative printer \u2014 not a real model",
+  "feeder": "Illustrative feeder \u2014 not a real model",
+  "spool": "Illustrative spool \u2014 no product SKU selected",
+  "claimScope": "Whether this exact spool and material combination is supported by this exact feeder.",
+  "status": "unknown",
+  "evidence": [],
+  "notes": "Schema demonstration only. No manufacturer compatibility, dimensions or performance are asserted. Shared filament diameter alone would not settle feeder compatibility."
+}

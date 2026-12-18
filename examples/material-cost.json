@@ -1,0 +1,22 @@
+{
+  "kind": "material-cost",
+  "example": true,
+  "assumptions": [
+    "Hypothetical USD price; not a live merchant offer.",
+    "100 g slicer total already includes supports.",
+    "20% added material is a chosen mass allowance, not a failure probability.",
+    "Electricity, labor, wear and tax are not added by this calculator."
+  ],
+  "input": {
+    "currency": "USD",
+    "costPerKg": 25,
+    "modelGrams": 100,
+    "extraPercent": 20
+  },
+  "expected": {
+    "currency": "USD",
+    "extraGrams": 20,
+    "totalGrams": 120,
+    "cost": 3
+  }
+}

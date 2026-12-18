@@ -1,0 +1,11 @@
+topic_id,candidate_query,reader_intent,guide_url,validation_status,search_volume
+storage,how to store PLA filament,Filament storage,https://printmaker.aisimplesystem.com/filament-storage,unvalidated,
+storage,PETG filament storage,Filament storage,https://printmaker.aisimplesystem.com/filament-storage,unvalidated,
+storage,dry box vs filament dryer,Filament storage,https://printmaker.aisimplesystem.com/filament-storage,unvalidated,
+cost,3D print material cost,Print material and failed-attempt costs,https://printmaker.aisimplesystem.com/material-cost,unvalidated,
+cost,failed 3D print cost,Print material and failed-attempt costs,https://printmaker.aisimplesystem.com/material-cost,unvalidated,
+cost,filament waste cost,Print material and failed-attempt costs,https://printmaker.aisimplesystem.com/material-cost,unvalidated,
+spool,filament spool dimensions,Spool and feeder compatibility,https://printmaker.aisimplesystem.com/compatibility,unvalidated,
+spool,will this spool fit my AMS,Spool and feeder compatibility,https://printmaker.aisimplesystem.com/compatibility,unvalidated,
+bundle,filament price per kg,Filament bundle comparison,https://printmaker.aisimplesystem.com/bundle-value,unvalidated,
+bundle,small filament spool bundle,Filament bundle comparison,https://printmaker.aisimplesystem.com/bundle-value,unvalidated,

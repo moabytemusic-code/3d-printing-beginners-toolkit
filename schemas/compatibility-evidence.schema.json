@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/moabytemusic-code/3d-printing-beginners-toolkit/main/schemas/compatibility-evidence.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "recordType",
+    "printer",
+    "feeder",
+    "spool",
+    "claimScope",
+    "status",
+    "evidence",
+    "notes"
+  ],
+  "properties": {
+    "recordType": {
+      "enum": [
+        "example",
+        "evidence"
+      ]
+    },
+    "printer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "feeder": {
+      "type": "string",
+      "minLength": 1
+    },
+    "spool": {
+      "type": "string",
+      "minLength": 1
+    },
+    "claimScope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "confirmed",
+        "unsupported",
+        "unknown"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "sourceUrl",
+          "sourceType",
+          "checkedOn",
+          "documentRevision",
+          "claim"
+        ],
+        "properties": {
+          "sourceUrl": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "sourceType": {
+            "const": "manufacturer"
+          },
+          "checkedOn": {
+            "type": "string",
+            "format": "date"
+          },
+          "documentRevision": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "claim": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "confirmed",
+              "unsupported"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence": {
+            "minItems": 1,
+            "type": "array"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "recordType": {
+            "const": "example"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "status": {
+            "const": "unknown"
+          }
+        }
+      }
+    }
+  ]
+}

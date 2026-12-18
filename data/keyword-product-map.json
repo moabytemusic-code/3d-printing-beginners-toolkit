@@ -1,0 +1,130 @@
+{
+  "affiliateLinksEnabled": false,
+  "newsletterSignupEnabled": false,
+  "mappings": [
+    {
+      "id": "storage",
+      "topic": "Filament storage",
+      "keywordThemes": [
+        "how to store PLA filament",
+        "PETG filament storage",
+        "dry box vs filament dryer"
+      ],
+      "guideUrl": "https://printmaker.aisimplesystem.com/filament-storage",
+      "products": [
+        {
+          "category": "Dry storage box",
+          "candidateProduct": "Polymaker PolyBox",
+          "sku": null,
+          "manufacturerSourceUrl": "https://wiki.polymaker.com/polymaker-products/accessories/polybox-tm",
+          "researchStatus": "needs-verification",
+          "affiliateProgram": null,
+          "affiliateUrl": null,
+          "affiliateEnabled": false
+        },
+        {
+          "category": "Desiccant",
+          "candidateProduct": null,
+          "sku": null,
+          "manufacturerSourceUrl": null,
+          "researchStatus": "needs-verification",
+          "affiliateProgram": null,
+          "affiliateUrl": null,
+          "affiliateEnabled": false
+        },
+        {
+          "category": "Active filament dryer",
+          "candidateProduct": null,
+          "sku": null,
+          "manufacturerSourceUrl": null,
+          "researchStatus": "needs-verification",
+          "affiliateProgram": null,
+          "affiliateUrl": null,
+          "affiliateEnabled": false
+        }
+      ],
+      "keywordValidation": "unvalidated",
+      "searchVolume": null
+    },
+    {
+      "id": "cost",
+      "topic": "Print material and failed-attempt costs",
+      "keywordThemes": [
+        "3D print material cost",
+        "failed 3D print cost",
+        "filament waste cost"
+      ],
+      "guideUrl": "https://printmaker.aisimplesystem.com/material-cost",
+      "products": [
+        {
+          "category": "Filament sold by verified net mass",
+          "candidateProduct": null,
+          "sku": null,
+          "manufacturerSourceUrl": null,
+          "researchStatus": "needs-verification",
+          "affiliateProgram": null,
+          "affiliateUrl": null,
+          "affiliateEnabled": false
+        }
+      ],
+      "keywordValidation": "unvalidated",
+      "searchVolume": null
+    },
+    {
+      "id": "spool",
+      "topic": "Spool and feeder compatibility",
+      "keywordThemes": [
+        "filament spool dimensions",
+        "will this spool fit my AMS"
+      ],
+      "guideUrl": "https://printmaker.aisimplesystem.com/compatibility",
+      "products": [
+        {
+          "category": "Exact spool SKU and feeder model",
+          "candidateProduct": null,
+          "sku": null,
+          "manufacturerSourceUrl": null,
+          "researchStatus": "needs-verification",
+          "affiliateProgram": null,
+          "affiliateUrl": null,
+          "affiliateEnabled": false
+        },
+        {
+          "category": "Manufacturer-supported spool accessory",
+          "candidateProduct": null,
+          "sku": null,
+          "manufacturerSourceUrl": null,
+          "researchStatus": "needs-verification",
+          "affiliateProgram": null,
+          "affiliateUrl": null,
+          "affiliateEnabled": false
+        }
+      ],
+      "keywordValidation": "unvalidated",
+      "searchVolume": null
+    },
+    {
+      "id": "bundle",
+      "topic": "Filament bundle comparison",
+      "keywordThemes": [
+        "filament price per kg",
+        "small filament spool bundle"
+      ],
+      "guideUrl": "https://printmaker.aisimplesystem.com/bundle-value",
+      "products": [
+        {
+          "category": "Filament bundle with verified mass per color",
+          "candidateProduct": null,
+          "sku": null,
+          "manufacturerSourceUrl": null,
+          "researchStatus": "needs-verification",
+          "affiliateProgram": null,
+          "affiliateUrl": null,
+          "affiliateEnabled": false
+        }
+      ],
+      "keywordValidation": "unvalidated",
+      "searchVolume": null
+    }
+  ]
+}

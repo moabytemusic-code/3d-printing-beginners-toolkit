@@ -1,0 +1,25 @@
+{
+  "kind": "failed-print-cost",
+  "example": true,
+  "assumptions": [
+    "Hypothetical grams and USD price.",
+    "Failed attempts consume 40 g in total, then a successful retry consumes 100 g.",
+    "Do not count these observed failed grams again as an extra allowance."
+  ],
+  "input": {
+    "currency": "USD",
+    "costPerKg": 25,
+    "failedAttemptsGrams": [
+      40
+    ],
+    "successfulPrintGrams": 100
+  },
+  "expected": {
+    "currency": "USD",
+    "failedGrams": 40,
+    "failedMaterialCost": 1,
+    "successfulMaterialCost": 2.5,
+    "totalGrams": 140,
+    "totalMaterialCost": 3.5
+  }
+}

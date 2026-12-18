@@ -1,0 +1,39 @@
+{
+  "kind": "bundle-comparison",
+  "example": true,
+  "assumptions": [
+    "Hypothetical prices on the same delivered-price basis.",
+    "Grams are net filament, excluding spool mass.",
+    "Unit price does not establish color availability, quality or compatibility."
+  ],
+  "input": {
+    "a": {
+      "currency": "USD",
+      "price": 40,
+      "spoolCount": 8,
+      "gramsPerSpool": 200
+    },
+    "b": {
+      "currency": "USD",
+      "price": 20,
+      "spoolCount": 1,
+      "gramsPerSpool": 1000
+    }
+  },
+  "expected": {
+    "a": {
+      "currency": "USD",
+      "totalGrams": 1600,
+      "totalKg": 1.6,
+      "costPerKg": 25
+    },
+    "b": {
+      "currency": "USD",
+      "totalGrams": 1000,
+      "totalKg": 1,
+      "costPerKg": 20
+    },
+    "cheaperByKg": "b",
+    "differencePerKg": 5
+  }
+}

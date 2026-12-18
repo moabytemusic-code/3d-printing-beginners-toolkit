@@ -1,0 +1,21 @@
+{
+  "name": "3d-printing-beginners-toolkit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Transparent filament cost calculators, JSON evidence schemas and printable planning templates.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "validate": "node scripts/validate.mjs",
+    "check": "npm test && npm run validate",
+    "example": "node src/cli.mjs examples/material-cost.json"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1"
+  }
+}
